@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+*.aps
+*.ipch
+*.VC.db
+*.VC.opendb
+
+# Результаты сборки
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.exe
+
+# ВАЖНО: файлы *.sln и *.vcxproj НЕ игнорируем —
+# без них проект невозможно открыть в Visual Studio.
+
+# Результаты работы программы
+lab7_out.txt
